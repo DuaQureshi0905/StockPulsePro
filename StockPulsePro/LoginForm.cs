@@ -12,6 +12,7 @@ namespace StockPulsePro
         public LoginForm()
         {
             InitializeComponent();
+            this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(System.Windows.Forms.Application.ExecutablePath);
             WireEvents();
         }
 

@@ -19,6 +19,7 @@ namespace StockPulsePro
         public MainForm()
         {
             InitializeComponent();
+            this.Icon = System.Drawing.Icon.ExtractAssociatedIcon(System.Windows.Forms.Application.ExecutablePath);
 
             _navButtons = new[]
             {
